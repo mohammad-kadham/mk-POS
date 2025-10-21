@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK POS</title>
+    <link rel="stylesheet" href="public/css/style.css">
+    <script src="app.js" defer type="module"></script>
+</head>
+
+<body>
+    <div class="main">
+        <div class="main__sidebar">
+            <button class="main__btn" data-action="sales">مبيعات</button>
+            <button class="main__btn btn-selected" data-action="products" >المنتجات</button>
+            <button class="main__btn" data-action="inventory">المخزون</button>
+            <button class="main__btn" data-action="cashier">الكاشير</button>
+            <button class="main__btn" data-action="reports">تقارير</button>
+        </div>
+        <div id="main-area" class="main__mainbar main-area">
+            
+            <div class="main-area__up">
+                <h1> المنتجات</h1>
+                <div class="search-bar">
+                    <button>+</button>
+                    <input type="text" name="product-name" id="search-input">
+                </div>
+            </div>
+            <div class="main-area__bottom">
+                <ul class="product-table">
+                    <li class="product-table__header">
+                        <h3 class="table-title">اسم المنج</h3>
+                    </li>
+                    <li class="product-table__header">
+                        <h3 class="table-title">السعر</h3>
+                    </li>
+                    <li class="product-table__header">
+                        <h3 class="table-title">الكمية</h3>
+                    </li>
+
+                </ul>
+                <ul class="product-table__content" id="product-list">
+                    <li class="product-table__item">
+                        <h3 class="table-item">منتج 1</h3>
+                        <h3>22￥ </h3>
+                        <h3>5</h3>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

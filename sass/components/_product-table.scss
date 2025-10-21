@@ -1,0 +1,24 @@
+.product-table{
+    list-style: none;
+    display: flex;
+    flex-direction: row-reverse;
+   border: 2px solid black;
+    justify-content: space-around;
+   
+    &__header{
+      
+        padding: 2rem;
+     
+    }
+    &__content{
+        display: flex;
+        flex-direction: column;
+    }
+    &__item{
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-around;
+        padding: 1rem 0;
+        border: 1px solid rgba(0, 0, 0, 0.342);
+    }
+}
